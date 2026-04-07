@@ -1,0 +1,10 @@
+# Database configuration
+# (Note: including database.sql for initial setup)
+
+# Web server
+.htaccess
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
